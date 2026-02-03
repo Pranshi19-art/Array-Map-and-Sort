@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Array Map and Sort</title>
+</head>
+
+<body>
+
+    <h2>Array Mapping and Sorting</h2>
+    <p id="output"></p>
+
+    <script>
+        // Original array
+        let numbers = [4, 2, 8, 6, 1];
+
+        // Mapping the array (multiply each element by 2)
+        let mappedArray = numbers.map(num => num * 2);
+
+        // Sorting in ascending order
+        let ascendingOrder = [...mappedArray].sort((a, b) => a - b);
+
+        // Sorting in descending order
+        let descendingOrder = [...mappedArray].sort((a, b) => b - a);
+
+        // Displaying the result
+        document.getElementById("output").innerHTML =
+            "Original Array: " + numbers + "<br><br>" +
+            "Mapped Array (×2): " + mappedArray + "<br><br>" +
+            "Ascending Order: " + ascendingOrder + "<br><br>" +
+            "Descending Order: " + descendingOrder;
+    </script>
+
+</body>
+
+</html>
